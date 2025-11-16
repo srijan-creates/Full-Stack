@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3b82f6;
+  --color-primary-dark: #2563eb;
+  --color-primary-light: #60a5fa;
+  --color-text-light: #ffffff;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-blue-500 text-white font-semibold text-base rounded-lg shadow-sm hover:shadow-md transition transform hover:scale-[1.02]  hover:bg-blue-600  focus:outline-none  duration-300  cursor-pointer;
+  }
+}

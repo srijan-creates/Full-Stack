@@ -1,0 +1,1 @@
+export {default as Signup} from "./pages/auth/Signup";
